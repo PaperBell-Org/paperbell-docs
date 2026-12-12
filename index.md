@@ -9,6 +9,8 @@ order: 0
 # PaperBell 新版用户教程
 
 
+想先看看 PaperBell 可以用在改稿的哪一步？打开[交稿前找错](https://paperbell.cn/docs/preflight.html)，跟着三条批注核对原句、样本量和图号。无需安装，文字只在本页处理。
+
 ## 教程结构
 
 | 部分                                   | 当前状态  | 说明                                           |
